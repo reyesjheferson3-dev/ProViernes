@@ -2,7 +2,7 @@
    Gestión de Estudiantes - JavaScript puro (sin POO)
    Instituto IDAT | Desarrollo de Interfaces I
    ===================================================== */
-
+// prueba de pull request AGREGADO RECIENTEMENTE 
 /* ---------- 1. VARIABLES Y CONSTANTES (string, number, boolean) ---------- */
 const CLAVE_STORAGE = "estudiantes_idat"; // string
 const NOTA_APROBATORIA = 13; // number
